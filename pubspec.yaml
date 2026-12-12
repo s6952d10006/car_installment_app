@@ -1,0 +1,26 @@
+name: car_installment_app
+description: "Car Installments - แอปคำนวณงวดรถ"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  # google_fonts 9.x รองรับ material_ui (รุ่น 8.x ยังใช้ flutter/material ทำให้ type ชนกัน)
+  google_fonts: ^9.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/car_icon.png
